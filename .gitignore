@@ -1,0 +1,8 @@
+dataset/
+train/
+test/
+valid/
+*.jpg
+*.jpeg
+*.png
+object_detection_model.h5
