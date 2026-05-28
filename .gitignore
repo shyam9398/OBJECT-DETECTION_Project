@@ -4,5 +4,5 @@ test/
 valid/
 *.jpg
 *.jpeg
-*.png
+.png
 object_detection_model.h5
