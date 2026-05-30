@@ -257,13 +257,13 @@ The project can be improved further by:
 Complete source code and project implementation files are available in this GitHub repository.
 
 Repository Link:
-https://github.com/mohan2515/git-commit--m-My-Object-Detection-Project-
+https://github.com/shyam9398/OBJECT-DETECTION_Project
 
 ---
 
 ## Author Details
 
-**Name:** Bankuru Mohan Charan Teja
+**Name:** Burla Syamala Rao
 **College:** Sir C R Reddy College of Engineering
 **Department:** Computer Science and Engineering (Final Year B.Tech)
 
